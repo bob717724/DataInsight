@@ -1,0 +1,4 @@
+lab4.AvgAnalyzer
+lab4.PassRateAnalyzer
+lab4.MaxMinAnalyzer
+lab4.DistributionAnalyzer
