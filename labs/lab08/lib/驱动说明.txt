@@ -1,0 +1,5 @@
+MySQL Connector/J 8.0.33
+来源：https://repo.maven.apache.org/maven2/com/mysql/mysql-connector-j/8.0.33/mysql-connector-j-8.0.33.jar
+SHA-256: e2a3b2fc726a1ac64e998585db86b30fa8bf3f706195b78bb77c5f99bf877bd9
+已核对 Maven Central 发布的 SHA-1 校验值。
+驱动以原始 JAR 分发，许可证与版权说明保留在 META-INF 中。

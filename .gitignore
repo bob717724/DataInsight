@@ -4,3 +4,7 @@ build/
 .DS_Store
 opencode.json
 .env
+
+# Local course artifacts
+labs/**/evidence/*_output.txt
+labs/lab08/lib/*.jar

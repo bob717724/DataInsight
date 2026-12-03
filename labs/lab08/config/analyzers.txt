@@ -1,0 +1,4 @@
+# 只加载本地可信分析器；新增实现后在这里注册。
+lab8.BasicAnalyzer
+lab8.GradeAnalyzer
+lab8.ParallelAnalyzer
