@@ -10,7 +10,7 @@ Java 应用程序开发课程实验项目，使用 JDK 17。
 | 四 | 继承、多态、接口与分析器扩展 | [labs/lab04](labs/lab04) |
 | 五 | 异常处理与成绩数据加载 | [labs/lab05](labs/lab05) |
 | 六 | CSV 解析、集合与分组统计 | [labs/lab06](labs/lab06) |
-| 七 | 多线程并行分析和线程安全 | [labs/lab07](labs/lab07) |
+| 七 | 多线程并行分析、线程安全与 TCP 聊天室 | [labs/lab07](labs/lab07) |
 | 八 | TCP 并发、JDBC 与综合分析 | [labs/lab08](labs/lab08) |
 
 各实验独立编译。在仓库根目录运行以下命令可验证实验一至三。
@@ -37,7 +37,12 @@ sh labs/lab04/run.sh full
 sh labs/lab05/run.sh
 sh labs/lab06/run.sh
 sh labs/lab07/run.sh
+sh labs/lab07/chat.sh check
 ```
+
+实验七可在不同终端运行 `sh labs/lab07/chat.sh server 9000` 和
+`sh labs/lab07/chat.sh client 127.0.0.1 9000 alice`。启动其他客户端时使用不同昵称。
+首行传昵称，输入 `/users` 查看在线名单，输入 `/quit` 退出。
 
 实验八可以直接运行模型检查及本机网络验证。
 
